@@ -1,0 +1,16 @@
+body{
+    background-color: black;
+}
+.logo-chefcito{
+    width: 50%;
+}
+.bg-azulito{
+    background-color: orangered;
+    color: black !important;
+    
+}
+.conteiner{
+    font-family: satisfy;
+    color: orangered;
+    padding: 5px;
+}
